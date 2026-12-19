@@ -2,7 +2,9 @@
 
 SNH48 星梦剧院（上海虹口 · 嘉兴路 267 号）的 Blender 三维模型与建模渲染代码，涵盖外街转角、一楼大厅与取票机、周边商店、咖啡区、楼梯与二楼照片墙、观众席、舞台灯光和后台。
 
-![嘉兴路与哈尔滨路转角](assets/preview/corner.jpg)
+视频：[《两天重建星梦剧院》（Bilibili）](https://www.bilibili.com/video/BV111mZzCE5G)
+
+[![嘉兴路与哈尔滨路转角](assets/preview/corner.jpg)](https://www.bilibili.com/video/BV111mZzCE5G)
 
 | 一楼大厅 | 二楼照片墙 | 舞台 · 《花》 |
 | :---: | :---: | :---: |
