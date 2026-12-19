@@ -4,6 +4,10 @@ SNH48 星梦剧院（上海虹口 · 嘉兴路 267 号）的 Blender 三维模�
 
 视频：[《两天重建星梦剧院》（Bilibili）](https://www.bilibili.com/video/BV111mZzCE5G)
 
+
+https://github.com/user-attachments/assets/852e484b-708f-4ffc-bf4f-d4fa4d1a83a2
+
+
 [![嘉兴路与哈尔滨路转角](assets/preview/corner.jpg)](https://www.bilibili.com/video/BV111mZzCE5G)
 
 | 一楼大厅 | 二楼照片墙 | 舞台 · 《花》 |
