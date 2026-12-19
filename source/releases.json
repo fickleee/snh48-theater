@@ -1,0 +1,576 @@
+{
+ "display": "https://www.sina.cn/news/detail/5277736405042506.html",
+ "catalog": "https://www.snh48.com/Discography.html",
+ "edition": "Exhibition, Jan 2026. Order inferred where hidden. Catalog artwork can differ from the physical pressing, especially where the case reflects the shop lights. Disc decoration is taken from the published semicircle where available. Rotation is approximate.",
+ "cases": {
+  "13a": {
+   "title": "无尽旋转【红版】",
+   "evidence": "hidden",
+   "release": "https://www.snh48.com/event/s12_red/",
+   "art": "https://www.snh48.com/attached/record/2019-08-08/225641cd_red.jpg",
+   "sleeve": "records/case13a.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/637585zb_1_1.png",
+   "disc": "records/disc13a.png",
+   "paper": 0.78,
+   "tint": "dd2227"
+  },
+  "13b": {
+   "title": "飞翔入手",
+   "evidence": "hidden",
+   "release": "https://www.snh48.com/event/s20/",
+   "art": "https://www.snh48.com/attached/record/2019-08-08/77205cd_fxrs_2.jpg",
+   "sleeve": "records/case13b.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/359183zb_1_2.png",
+   "disc": "records/disc13b.png",
+   "paper": 0.78,
+   "tint": "4d95db"
+  },
+  "13c": {
+   "title": "爱的幸运曲奇",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s33/",
+   "art": "https://www.snh48.com/attached/record/2019-08-08/719223cd_fxrs_3.jpg",
+   "sleeve": "records/case13c.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/861055zb_1_3.png",
+   "disc": "records/disc13c.png",
+   "paper": 0.78,
+   "tint": "e0b8cc"
+  },
+  "14a": {
+   "title": "心电感应",
+   "evidence": "hidden",
+   "release": "https://www.snh48.com/event/s40/",
+   "art": "https://www.snh48.com/attached/record/2019-08-08/862323cd_fxrs_4.jpg",
+   "sleeve": "records/case14a.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/612087zb_1_4.png",
+   "disc": "records/disc14a.png",
+   "paper": 0.78,
+   "tint": "de6f89"
+  },
+  "14b": {
+   "title": "一心向前",
+   "evidence": "hidden",
+   "release": "https://www.snh48.com/event/s51/",
+   "art": "https://www.snh48.com/attached/record/2019-08-08/792797cd_fxrs_6.jpg",
+   "sleeve": "records/case14b.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/617103zb_1_6.png",
+   "disc": "records/disc14b.png",
+   "paper": 0.78,
+   "tint": "2a7fb0"
+  },
+  "14c": {
+   "title": "呜吒（UZA）",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s69/",
+   "art": "https://www.snh48.com/attached/record/2019-08-08/617163cd_fxrs_7.jpg",
+   "sleeve": "records/case14c.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/711634zb_1_7.png",
+   "disc": "records/disc14c.png",
+   "paper": 0.78,
+   "tint": "2b2420"
+  },
+  "15a": {
+   "title": "青春的约定",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s83/",
+   "art": "https://www.snh48.com/attached/record/2019-08-08/939832cd_fxrs_8.jpg",
+   "sleeve": "records/case15a.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/264404zb_1_8.png",
+   "disc": "records/disc15a.png",
+   "paper": 0.78,
+   "tint": "c50210"
+  },
+  "15b": {
+   "title": "雨季之后",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s89/",
+   "art": "https://www.snh48.com/attached/record/2019-08-08/120698cd_fxrs_9.jpg",
+   "sleeve": "records/case15b.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/150931zb_1_9.png",
+   "disc": "records/disc15b.png",
+   "paper": 0.78,
+   "tint": "75a24a"
+  },
+  "15c": {
+   "title": "盛夏好声音",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s97/",
+   "art": "https://www.snh48.com/attached/record/2019-08-08/467892cd_fxrs_10.jpg",
+   "sleeve": "records/case15c.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/396845zb_1_10.png",
+   "disc": "records/disc15c.png",
+   "paper": 0.78,
+   "tint": "278ed5"
+  },
+  "15d": {
+   "title": "万圣节之夜",
+   "evidence": "hidden",
+   "release": "https://www.snh48.com/event/s113/",
+   "art": "https://www.snh48.com/attached/record/2019-08-08/345601cd_fxrs_11.jpg",
+   "sleeve": "records/case15d.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/147384zb_1_11.png",
+   "disc": "records/disc15d.png",
+   "paper": 0.78,
+   "tint": "181310"
+  },
+  "15e": {
+   "title": "新年的钟声",
+   "evidence": "hidden",
+   "release": "https://www.snh48.com/event/s125/",
+   "art": "https://www.snh48.com/attached/record/2019-08-08/55634cd_fxrs_13.jpg",
+   "sleeve": "records/case15e.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/71645zb_1_13.png",
+   "disc": "records/disc15e.png",
+   "paper": 0.78,
+   "tint": "d50122"
+  },
+  "16a": {
+   "title": "源动力",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s139/",
+   "art": "https://www.snh48.com/attached/record/2019-08-08/229139cd_fxrs_14.jpg",
+   "sleeve": "records/case16a.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/524288zb_1_14.png",
+   "disc": "records/disc16a.png",
+   "paper": 0.78,
+   "tint": "556374"
+  },
+  "16b": {
+   "title": "梦想岛",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s145/",
+   "art": "https://www.snh48.com/attached/record/2019-08-08/823264cd_fxrs_15.jpg",
+   "sleeve": "records/case16b.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/929374zb_1_15.png",
+   "disc": "records/disc16b.png",
+   "paper": 0.78,
+   "tint": "b75379"
+  },
+  "16c": {
+   "title": "浪漫关系",
+   "evidence": "reflection",
+   "release": "https://www.snh48.com/event/s162/",
+   "art": "https://www.snh48.com/attached/record/2019-08-08/466909cd_fxrs_16.jpg",
+   "sleeve": "records/case16c.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/146343zb_1_16.png",
+   "disc": "records/disc16c.png",
+   "paper": 0.78,
+   "tint": "bf1f30"
+  },
+  "16d": {
+   "title": "公主披风",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s162/",
+   "art": "https://www.snh48.com/attached/record/2019-08-08/774342cd_fxrs_17.jpg",
+   "sleeve": "records/case16d.jpg",
+   "print": "https://www.sina.cn/news/detail/5277736405042506.html",
+   "disc": "wb0101_07.jpg",
+   "printUV": [
+    0.4294507,
+    0.5031553,
+    0.0209229,
+    0.0279062
+   ],
+   "tint": "cdab79"
+  },
+  "16e": {
+   "title": "新年这一刻",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s173/",
+   "art": "https://www.snh48.com/attached/record/2019-08-08/730538cd_fxrs_19.jpg",
+   "sleeve": "records/case16e.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/540313zb_1_19.png",
+   "disc": "records/disc16e.png",
+   "paper": 0.78,
+   "tint": "ca5360"
+  },
+  "17a": {
+   "title": "彼此的未来",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s183/",
+   "art": "https://www.snh48.com/attached/record/2019-08-08/672164cd_fxrs_20.jpg",
+   "sleeve": "records/case17a.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/548991zb_1_20.png",
+   "disc": "records/disc17a.png",
+   "paper": 0.78,
+   "tint": "bece9b"
+  },
+  "17b": {
+   "title": "夏日柠檬船 B版",
+   "evidence": "reflection",
+   "release": "https://www.snh48.com/event/s194/",
+   "art": "https://www.snh48.com/event/s194/images/scp7.png",
+   "sleeve": "records/case17b.png",
+   "uv": [
+    [
+     0.181651,
+     0.029902
+    ],
+    [
+     0.704587,
+     0.130392
+    ],
+    [
+     0.61055,
+     0.685784
+    ],
+    [
+     0.086239,
+     0.582843
+    ]
+   ],
+   "print": "https://www.snh48.com/attached/record/2019-08-08/395304zb_1_23.png",
+   "disc": "records/disc17b.png",
+   "paper": 0.78,
+   "tint": "c7c5b8"
+  },
+  "17c": {
+   "title": "那不勒斯的黎明",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s209/",
+   "art": "https://www.snh48.com/attached/record/2021-03-10/204031nbls.jpg",
+   "sleeve": "records/case17c.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/240057zb_1_25.png",
+   "disc": "records/disc17c.png",
+   "paper": 0.5,
+   "tint": "d6ae8e"
+  },
+  "17d": {
+   "title": "甜蜜盛典",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s220/",
+   "art": "https://www.snh48.com/attached/record/2019-08-08/155463cd_fxrs_27.jpg",
+   "sleeve": "records/case17d.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/734080zb_1_27.png",
+   "disc": "records/disc17d.png",
+   "paper": 0.78,
+   "tint": "901719"
+  },
+  "18a": {
+   "title": "未来的乐章",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s230/",
+   "art": "https://www.snh48.com/attached/record/2019-08-07/712731cd_fxrs_28.jpg",
+   "sleeve": "records/case18a.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/149166zb_1_28.png",
+   "disc": "records/disc18a.png",
+   "paper": 0.78,
+   "tint": "ded6c9"
+  },
+  "18b": {
+   "title": "森林法则",
+   "evidence": "reflection",
+   "release": "https://www.snh48.com/event/s238/",
+   "art": "https://www.snh48.com/event/s238/images/cp7.png",
+   "sleeve": "records/case18b.png",
+   "uv": [
+    [
+     0.184921,
+     0.027234
+    ],
+    [
+     0.702381,
+     0.121702
+    ],
+    [
+     0.610317,
+     0.694043
+    ],
+    [
+     0.090079,
+     0.58766
+    ]
+   ],
+   "print": "https://www.snh48.com/attached/record/2019-08-08/967561zb_1_29.png",
+   "disc": "records/disc18b.png",
+   "paper": 0.78,
+   "tint": "101d38"
+  },
+  "18c": {
+   "title": "魔女的诗篇",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s251/",
+   "art": "https://www.snh48.com/attached/record/2019-08-07/518426cd_fxrs_32.jpg",
+   "sleeve": "records/case18c.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/951882zb_1_32.png",
+   "disc": "records/disc18c.png",
+   "paper": 0.78,
+   "tint": "b1bdc3"
+  },
+  "18d": {
+   "title": "此刻到永远",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s257/",
+   "art": "https://www.snh48.com/attached/record/2019-08-07/233336cd_fxrs_34.jpg",
+   "sleeve": "records/case18d.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/552804zb_1_34.png",
+   "disc": "records/disc18d.png",
+   "paper": 0.78,
+   "tint": "f3a9c0"
+  },
+  "19a": {
+   "title": "我们的旅程",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s265/",
+   "art": "https://www.snh48.com/attached/record/2019-08-07/50335cd_fxrs_35.jpg",
+   "sleeve": "records/case19a.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-08-08/543093zb_1_35.png",
+   "disc": "records/disc19a.png",
+   "paper": 0.78,
+   "tint": "f2e3d0"
+  },
+  "19b": {
+   "title": "那年夏天的梦",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s270/",
+   "art": "https://www.sina.cn/news/detail/5277736405042506.html",
+   "sleeve": "wb0101_07.jpg",
+   "uv": [
+    [
+     0.537315,
+     0.208519
+    ],
+    [
+     0.578056,
+     0.208519
+    ],
+    [
+     0.578056,
+     0.263086
+    ],
+    [
+     0.537315,
+     0.263086
+    ]
+   ],
+   "print": "https://www.snh48.com/attached/record/2019-08-08/683461zb_1_36.png",
+   "disc": "records/disc19b.png",
+   "paper": 0.78,
+   "tint": "cad3da"
+  },
+  "19c": {
+   "title": "时间的歌",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s280/",
+   "art": "https://www.snh48.com/attached/record/2019-10-11/71931cd_fxrs_38.jpg",
+   "sleeve": "records/case19c.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-10-12/340914时间的歌.png",
+   "disc": "records/disc19c.png",
+   "paper": 0.78,
+   "tint": "161e2b"
+  },
+  "19d": {
+   "title": "青春之翼",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s283/",
+   "art": "https://www.snh48.com/attached/record/2019-12-30/8721fm.jpg",
+   "sleeve": "records/case19d.jpg",
+   "print": "https://www.snh48.com/attached/record/2019-12-30/813747qczy——cd.png",
+   "disc": "records/disc19d.png",
+   "paper": 0.78,
+   "tint": "302328"
+  },
+  "20a": {
+   "title": "天晴了",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s285/",
+   "art": "https://www.snh48.com/attached/record/2020-06-19/573116cd.jpg",
+   "sleeve": "records/case20a.jpg",
+   "print": "https://www.snh48.com/attached/record/2020-06-19/116394cdb.png",
+   "disc": "records/disc20a.png",
+   "paper": 0.78,
+   "tint": "bf8980"
+  },
+  "20b": {
+   "title": "TAKE ME",
+   "evidence": "reflection",
+   "release": "https://www.snh48.com/event/s286/",
+   "art": "https://www.snh48.com/attached/record/2020-09-17/897197cp.jpg",
+   "sleeve": "records/case20b.jpg",
+   "print": "https://www.snh48.com/attached/record/2020-09-17/732146cpp.png",
+   "disc": "records/disc20b.png",
+   "paper": 0.5,
+   "tint": "e2b841"
+  },
+  "20c": {
+   "title": "F.L.Y成长三部曲",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s290/",
+   "art": "https://www.snh48.com/attached/record/2020-11-12/410693fly.jpg",
+   "sleeve": "records/case20c.jpg",
+   "print": "https://www.snh48.com/attached/record/2020-11-12/231861pan.png",
+   "disc": "records/disc20c.png",
+   "paper": 0.5,
+   "tint": "508ba7"
+  },
+  "21a": {
+   "title": "怦然心动",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s299/",
+   "art": "https://www.snh48.com/attached/record/2021-07-08/852411cp.jpg",
+   "sleeve": "records/case21a.jpg",
+   "print": "https://www.snh48.com/attached/record/2021-07-08/1687cpp.png",
+   "disc": "records/disc21a.png",
+   "paper": 0.5,
+   "tint": "f1eee1"
+  },
+  "21b": {
+   "title": "花戎",
+   "evidence": "visible",
+   "release": "https://www.snh48.com/event/s303/",
+   "art": "https://www.snh48.com/attached/record/2021-10-25/934614hr.jpg",
+   "sleeve": "records/case21b.jpg",
+   "print": "https://www.snh48.com/attached/record/2021-10-25/623840hrt.png",
+   "disc": "records/disc21b.png",
+   "paper": 0.5,
+   "tint": "151517"
+  },
+  "22a": {
+   "title": "绝无仅有的感动",
+   "evidence": "hidden",
+   "release": "http://www.ckg48.com/event/s310/",
+   "art": "https://www.snh48.com/attached/record/2022-03-07/318264cp.jpg",
+   "sleeve": "records/case22a.jpg",
+   "print": "https://www.snh48.com/attached/record/2022-03-07/325177cpp.png",
+   "disc": "records/disc22a.png",
+   "paper": 0.5,
+   "tint": "d8d8da"
+  },
+  "22b": {
+   "title": "海砂",
+   "evidence": "hidden",
+   "release": "https://www.ckg48.com/event/s313/",
+   "art": "https://www.snh48.com/attached/record/2022-09-02/571994hs.jpg",
+   "sleeve": "records/case22b.jpg",
+   "print": "https://www.snh48.com/attached/record/2022-09-02/439648Untitled-1.png",
+   "disc": "records/disc22b.png",
+   "paper": 0.5,
+   "tint": "56b2d7"
+  },
+  "22c": {
+   "title": "丝路",
+   "evidence": "visible",
+   "release": "https://www.ckg48.com/event/s315/",
+   "art": "https://www.snh48.com/attached/record/2022-11-09/20221109275107.jpg",
+   "sleeve": "records/case22c.jpg",
+   "print": "https://www.snh48.com/attached/record/2022-11-09/20221109851117.png",
+   "disc": "records/disc22c.png",
+   "paper": 0.5,
+   "tint": "c5311f"
+  },
+  "23a": {
+   "title": "重逢的世界",
+   "evidence": "visible",
+   "release": "https://event.ckg48.com/s321/",
+   "art": "https://www.snh48.com/attached/record/2023-02-25/20230225238317.jpg",
+   "sleeve": "records/case23a.jpg",
+   "print": "https://event.ckg48.com/s321/ep/image/pic_biaozhun.png",
+   "disc": "records/physical23a.png",
+   "printUV": [
+    0.6667391,
+    0.3194783,
+    0.2986087,
+    0.2986087
+   ],
+   "tint": "9c4d43"
+  },
+  "23b": {
+   "title": "爱的回响",
+   "evidence": "reflection",
+   "release": "https://www.ckg48.com/event/s324/",
+   "art": "https://www.snh48.com/attached/image/20230516/20230516012905_70249.jpg",
+   "sleeve": "records/case23b.jpg",
+   "print": "https://www.snh48.com/attached/image/20230516/20230516013010_50138.jpg",
+   "disc": "records/physical23b.jpg",
+   "printUV": [
+    0.6428429,
+    0.3431286,
+    0.2417714,
+    0.2417714
+   ],
+   "tint": "17314b"
+  },
+  "23c": {
+   "title": "Number One",
+   "evidence": "reflection",
+   "release": "https://event.ckg48.com/s329/",
+   "art": "https://www.snh48.com/attached/record/2023-10-17/20231017380110.jpg",
+   "sleeve": "records/case23c.jpg",
+   "print": "https://www.snh48.com/attached/record/2023-10-17/20231017861704.png",
+   "disc": "records/disc23c.png",
+   "paper": 0.5,
+   "tint": "594226"
+  },
+  "24a": {
+   "title": "因为你",
+   "evidence": "visible",
+   "release": "https://event.ckg48.com/s335/",
+   "art": "https://www.snh48.com/attached/record/2024-04-26/20240426156193.jpg",
+   "sleeve": "records/case24a.jpg",
+   "print": "https://www.snh48.com/attached/record/2024-04-26/20240426723711.png",
+   "disc": "records/disc24a.png",
+   "paper": 0.5,
+   "tint": "3184bd"
+  },
+  "24b": {
+   "title": "薄荷糖",
+   "evidence": "visible",
+   "release": "https://event.ckg48.com/s337/",
+   "art": "https://www.snh48.com/attached/record/2024-05-20/20240520293830.jpg",
+   "sleeve": "records/case24b.jpg",
+   "print": "https://www.snh48.com/attached/image/20240510/20240510103223_88187.png",
+   "disc": "records/physical24b.png",
+   "printUV": [
+    0.6641667,
+    0.3256111,
+    0.2971444,
+    0.2971444
+   ],
+   "tint": "d7e3ea"
+  },
+  "24c": {
+   "title": "最好的朋友",
+   "evidence": "visible",
+   "release": "https://event.ckg48.com/s342/",
+   "art": "https://www.snh48.com/attached/record/2024-10-21/20241021917788.jpg",
+   "sleeve": "records/case24c.jpg",
+   "print": "https://www.snh48.com/attached/record/2024-10-21/20241021670602.png",
+   "disc": "records/disc24c.png",
+   "paper": 0.5,
+   "tint": "5286b2"
+  },
+  "25a": {
+   "title": "致明天",
+   "evidence": "visible",
+   "release": "https://event.ckg48.com/s345/",
+   "art": "https://www.snh48.com/attached/record/2025-02-25/20250225220555.jpg",
+   "sleeve": "records/case25a.jpg",
+   "print": "https://www.snh48.com/attached/record/2025-02-25/20250225816486.png",
+   "disc": "records/disc25a.png",
+   "paper": 0.5,
+   "tint": "c82a21"
+  },
+  "25b": {
+   "title": "再见，坏天气",
+   "evidence": "visible",
+   "release": "https://event.ckg48.com/s347/",
+   "art": "https://www.snh48.com/attached/record/2025-05-19/20250519517411.jpg",
+   "sleeve": "records/case25b.jpg",
+   "print": "https://www.snh48.com/attached/record/2025-05-19/20250519710116.png",
+   "disc": "records/disc25b.png",
+   "paper": 0.5,
+   "tint": "f8332a"
+  },
+  "25c": {
+   "title": "终极殿堂",
+   "evidence": "visible",
+   "release": "https://event.ckg48.com/s351/",
+   "art": "https://www.snh48.com/attached/record/2025-10-20/20251020432364.jpg",
+   "sleeve": "records/case25c.jpg",
+   "print": "https://www.snh48.com/attached/record/2025-10-20/20251020126132.png",
+   "disc": "records/disc25c.png",
+   "paper": 0.5,
+   "tint": "191519"
+  }
+ }
+}

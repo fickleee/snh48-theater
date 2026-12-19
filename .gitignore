@@ -1,0 +1,18 @@
+# Python & OS caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large binaries & local working directories (StarDream.blend is distributed via GitHub Releases)
+*.blend
+*.blend1
+*.blend2
+/runtime/
+/work/
+/output/
+/media/
+/cache/

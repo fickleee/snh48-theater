@@ -1,0 +1,44 @@
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+
+Copyright (c) 2026 fickleee
+
+Scope:
+This license applies to the original 3D architectural geometry, procedural
+lighting setups, custom shaders, camera rigs, and rendered preview images
+created by the author, including:
+- `StarDream.blend` (distributed via GitHub Releases)
+- `assets/preview/*.jpg`
+
+You are free to:
+- Share — copy and redistribute the material in any medium or format
+- Adapt — remix, transform, and build upon the material
+
+Under the following terms:
+- Attribution (BY) — You must give appropriate credit, provide a link to this
+  repository and the license, and indicate if changes were made.
+- NonCommercial (NC) — You may not use the material for commercial purposes
+  (including reselling the model, paid downloads, commercial advertising, or
+  paid venues/exhibitions).
+- ShareAlike (SA) — If you remix, transform, or build upon the material, you
+  must distribute your contributions under the same CC BY-NC-SA 4.0 license.
+
+Full legal text:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+---
+
+Third-Party Materials Exclusion (Important):
+The packed textures inside `StarDream.blend` include visual references and
+official imagery (such as SNH48 member portraits, team emblems, album covers,
+merchandise artwork, posters, and ticket/screen graphics) used solely for
+non-commercial fan archival and architectural reconstruction.
+
+All intellectual property rights to those third-party visual elements remain
+with their respective copyright holders (including Shanghai Siba Culture Media
+Co., Ltd. / SNH48 Group). They are NOT granted under MIT or CC BY-NC-SA 4.0,
+and must not be extracted separately or used for any commercial purpose.
+
+Open-Source Surface Textures & HDRI:
+Selected PBR surface maps and the dusk environment HDRI (`aarfontein_dusk_4k.hdr`)
+originate from Poly Haven (https://polyhaven.com/) under the CC0 1.0 Public
+Domain Dedication.

@@ -1,0 +1,266 @@
+{
+  "wooden_floor_01_Diffuse.jpg": {
+    "asset": "wooden_floor_01",
+    "quality": "8k",
+    "role": "Diffuse",
+    "md5": "3cdabc0c73ef23e50066401f5a171521",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/8k/wooden_floor_01/wooden_floor_01_diff_8k.jpg",
+    "size": 51524793
+  },
+  "wooden_floor_01_Rough.jpg": {
+    "asset": "wooden_floor_01",
+    "quality": "8k",
+    "role": "Rough",
+    "md5": "9d6fca8694d044dae23e8df3a177e192",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/8k/wooden_floor_01/wooden_floor_01_rough_8k.jpg",
+    "size": 25450325
+  },
+  "wooden_floor_01_Height.jpg": {
+    "asset": "wooden_floor_01",
+    "quality": "8k",
+    "role": "Displacement",
+    "md5": "cc231330e8d462dc7286b620fbed70ab",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/8k/wooden_floor_01/wooden_floor_01_disp_8k.jpg",
+    "size": 21517264
+  },
+  "velour_velvet_Diffuse.jpg": {
+    "asset": "velour_velvet",
+    "quality": "8k",
+    "role": "Diffuse",
+    "md5": "86503d82223a9d69eb3ba65b129bf09f",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/8k/velour_velvet/velour_velvet_diff_8k.jpg",
+    "size": 50855599
+  },
+  "velour_velvet_Rough.jpg": {
+    "asset": "velour_velvet",
+    "quality": "4k",
+    "role": "Rough",
+    "md5": "58d87ba10983cae6be0f756917dbfb72",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/velour_velvet/velour_velvet_rough_4k.jpg",
+    "size": 15136265
+  },
+  "velour_velvet_Height.jpg": {
+    "asset": "velour_velvet",
+    "quality": "4k",
+    "role": "Displacement",
+    "md5": "5b062996229025e30967348f00f1bd2c",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/velour_velvet/velour_velvet_disp_4k.jpg",
+    "size": 4125315
+  },
+  "wood_floor_Diffuse.jpg": {
+    "asset": "wood_floor",
+    "quality": "4k",
+    "role": "Diffuse",
+    "md5": "0ec20da4eb478c72f34b73e6421d6a9a",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/wood_floor/wood_floor_diff_4k.jpg",
+    "size": 10771881
+  },
+  "wood_floor_Rough.jpg": {
+    "asset": "wood_floor",
+    "quality": "4k",
+    "role": "Rough",
+    "md5": "2667e84c12fe5bf05312d224175a64e0",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/wood_floor/wood_floor_rough_4k.jpg",
+    "size": 8369568
+  },
+  "wood_floor_Height.jpg": {
+    "asset": "wood_floor",
+    "quality": "4k",
+    "role": "Displacement",
+    "md5": "6900de8a4600a945de0f0782ec15e416",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/wood_floor/wood_floor_disp_4k.jpg",
+    "size": 7157812
+  },
+  "wood_table_Diffuse.jpg": {
+    "asset": "wood_table",
+    "quality": "4k",
+    "role": "Diffuse",
+    "md5": "24579a2c8b7af245105e012994ae6609",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/wood_table/wood_table_diff_4k.jpg",
+    "size": 14667959
+  },
+  "wood_table_Rough.jpg": {
+    "asset": "wood_table",
+    "quality": "4k",
+    "role": "Rough",
+    "md5": "c3249f3b7ea2c5ef3b106dbfcd136c12",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/wood_table/wood_table_rough_4k.jpg",
+    "size": 9070806
+  },
+  "wood_table_Height.jpg": {
+    "asset": "wood_table",
+    "quality": "4k",
+    "role": "Displacement",
+    "md5": "3f78071c3c182d4082e484325dc26dce",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/wood_table/wood_table_disp_4k.jpg",
+    "size": 2629882
+  },
+  "grey_plaster_Diffuse.jpg": {
+    "asset": "grey_plaster",
+    "quality": "4k",
+    "role": "Diffuse",
+    "md5": "52ad3213488fbf334052a437aa93d641",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/grey_plaster/grey_plaster_diff_4k.jpg",
+    "size": 12189305
+  },
+  "grey_plaster_Rough.jpg": {
+    "asset": "grey_plaster",
+    "quality": "4k",
+    "role": "Rough",
+    "md5": "ac15b9bd6e7bec1713852041b7337a45",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/grey_plaster/grey_plaster_rough_4k.jpg",
+    "size": 10505238
+  },
+  "grey_plaster_Height.jpg": {
+    "asset": "grey_plaster",
+    "quality": "4k",
+    "role": "Displacement",
+    "md5": "1375300be3f8a5fa871966083b8f7e19",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/grey_plaster/grey_plaster_disp_4k.jpg",
+    "size": 2006018
+  },
+  "granite_tile_Diffuse.jpg": {
+    "asset": "granite_tile",
+    "quality": "4k",
+    "role": "Diffuse",
+    "md5": "2a0253486ea71ce26a3a3cd5f913edce",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/granite_tile/granite_tile_diff_4k.jpg",
+    "size": 12787977
+  },
+  "granite_tile_Rough.jpg": {
+    "asset": "granite_tile",
+    "quality": "4k",
+    "role": "Rough",
+    "md5": "4b4ecc5d7719d572bae2031415d737cc",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/granite_tile/granite_tile_rough_4k.jpg",
+    "size": 10474922
+  },
+  "granite_tile_Height.jpg": {
+    "asset": "granite_tile",
+    "quality": "4k",
+    "role": "Displacement",
+    "md5": "30decb34b2c30e37ee9e37ea1f2d9bb6",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/granite_tile/granite_tile_disp_4k.jpg",
+    "size": 3728241
+  },
+  "asphalt_02_Diffuse.jpg": {
+    "asset": "asphalt_02",
+    "quality": "4k",
+    "role": "Diffuse",
+    "md5": "c77ab7e6b6ffc7f50d572cd3fc4ffeb5",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/asphalt_02/asphalt_02_diff_4k.jpg",
+    "size": 11654128
+  },
+  "asphalt_02_Rough.jpg": {
+    "asset": "asphalt_02",
+    "quality": "4k",
+    "role": "Rough",
+    "md5": "e59f427935f526a22635a668e10ea4b0",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/asphalt_02/asphalt_02_rough_4k.jpg",
+    "size": 8506335
+  },
+  "asphalt_02_Height.jpg": {
+    "asset": "asphalt_02",
+    "quality": "4k",
+    "role": "Displacement",
+    "md5": "75d7eb58d16ad266d775d42254ae351f",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/asphalt_02/asphalt_02_disp_4k.jpg",
+    "size": 3285864
+  },
+  "brick_wall_001_Diffuse.jpg": {
+    "asset": "brick_wall_001",
+    "quality": "4k",
+    "role": "Diffuse",
+    "md5": "f7af74a75eb4e90556345061f480dcc6",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/brick_wall_001/brick_wall_001_diffuse_4k.jpg",
+    "size": 6544897
+  },
+  "brick_wall_001_Rough.jpg": {
+    "asset": "brick_wall_001",
+    "quality": "4k",
+    "role": "Rough",
+    "md5": "99659a2a97f98cf3b67975cfdf4415b6",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/brick_wall_001/brick_wall_001_rough_4k.jpg",
+    "size": 2849392
+  },
+  "brick_wall_001_Height.jpg": {
+    "asset": "brick_wall_001",
+    "quality": "4k",
+    "role": "Displacement",
+    "md5": "2184e22d6aca54eee0131d2ff15e09e1",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/brick_wall_001/brick_wall_001_displacement_4k.jpg",
+    "size": 1375034
+  },
+  "concrete_wall_003_Diffuse.jpg": {
+    "asset": "concrete_wall_003",
+    "quality": "4k",
+    "role": "Diffuse",
+    "md5": "4a0e2fa5a96db003954a59398371204d",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/concrete_wall_003/concrete_wall_003_diff_4k.jpg",
+    "size": 4314531
+  },
+  "concrete_wall_003_Rough.jpg": {
+    "asset": "concrete_wall_003",
+    "quality": "4k",
+    "role": "Rough",
+    "md5": "e0b80df67ca1e9aec7a4c2eb8cff069a",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/concrete_wall_003/concrete_wall_003_rough_4k.jpg",
+    "size": 4067366
+  },
+  "concrete_wall_003_Height.jpg": {
+    "asset": "concrete_wall_003",
+    "quality": "4k",
+    "role": "Displacement",
+    "md5": "136edd1b415e978833d1b8dc43a69218",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/concrete_wall_003/concrete_wall_003_disp_4k.jpg",
+    "size": 505317
+  },
+  "painted_metal_shutter_Diffuse.jpg": {
+    "asset": "painted_metal_shutter",
+    "quality": "4k",
+    "role": "Diffuse",
+    "md5": "368eea07dd65e67356da570127a76584",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/painted_metal_shutter/painted_metal_shutter_diff_4k.jpg",
+    "size": 9072625
+  },
+  "painted_metal_shutter_Rough.jpg": {
+    "asset": "painted_metal_shutter",
+    "quality": "4k",
+    "role": "Rough",
+    "md5": "e7b863448bc00aa7da79611aa7bc3c2d",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/painted_metal_shutter/painted_metal_shutter_rough_4k.jpg",
+    "size": 8793423
+  },
+  "painted_metal_shutter_Height.jpg": {
+    "asset": "painted_metal_shutter",
+    "quality": "4k",
+    "role": "Displacement",
+    "md5": "913e805ab81067e73bf3bd4ea85fe905",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/painted_metal_shutter/painted_metal_shutter_disp_4k.jpg",
+    "size": 3393994
+  },
+  "grey_plaster_02_Diffuse.jpg": {
+    "asset": "grey_plaster_02",
+    "quality": "4k",
+    "role": "Diffuse",
+    "md5": "ccb243eb466f9b712098b93743377f30",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/grey_plaster_02/grey_plaster_02_diff_4k.jpg",
+    "size": 11696391
+  },
+  "grey_plaster_02_Rough.jpg": {
+    "asset": "grey_plaster_02",
+    "quality": "4k",
+    "role": "Rough",
+    "md5": "af00e3bcb26154ae3b4389270a4c6d3c",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/grey_plaster_02/grey_plaster_02_rough_4k.jpg",
+    "size": 10018137
+  },
+  "grey_plaster_02_Height.jpg": {
+    "asset": "grey_plaster_02",
+    "quality": "4k",
+    "role": "Displacement",
+    "md5": "4a088847caa3427a2d4b26ded094791a",
+    "link": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/grey_plaster_02/grey_plaster_02_disp_4k.jpg",
+    "size": 2034310
+  }
+}
