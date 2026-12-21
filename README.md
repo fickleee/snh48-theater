@@ -29,14 +29,15 @@ blender StarDream.blend --python source/desk.py
 
 ## 脚本渲染
 
-需要批量出图、选座视角或全景时，可以用 Python 3.13 安装依赖：
+批量出图、选座视角和全景使用 Python 3.13 与 `bpy` 5.2.5。在仓库根目录创建环境并激活，以下以 Windows PowerShell 为例。
 
-```bash
+```powershell
 uv venv --python 3.13 .venv
 uv pip install --python .venv/Scripts/python.exe -r source/requirements.txt
+.\.venv\Scripts\Activate.ps1
 ```
 
-常用入口：
+以下示例默认使用 NVIDIA GPU 和 OptiX。`visit.py` 和 `stills.py` 可通过 `--device CUDA` 切换后端，`seatrender.py` 支持用 `--cpu 8` 指定 8 个 CPU 线程。
 
 ```bash
 # 渲染指定座位或机位（支持 on / dim / ice / hua / garden / radio 等灯光）
@@ -54,13 +55,33 @@ python source/seatrender.py StarDream.blend work/seating hua 2048 16 r0109 r0809
 
 想用云端 GPU 渲染可以直接打开 [source/Colab.ipynb](source/Colab.ipynb) 并上传 `StarDream.blend`。
 
-> `source/build.py` 为场景构建源码，从零重建需要自行准备贴图缓存；如果只是查看、二创或渲染，直接用 Release 里的 `StarDream.blend` 即可。
+## 重建与校验
+
+查看、二创或渲染可直接使用 Release 里的 `StarDream.blend`。想核对模型里的贴图、座号和机位，或测试灯光切换和三屏放映，可在上面的环境中运行以下命令。第二条会在 `work/controls` 生成测试片。
+
+```bash
+python source/audit.py StarDream.blend
+python source/validation/controls.py StarDream.blend work/controls
+```
+
+- **从源码建模**需要准备贴图缓存和 Windows 字体。`source/build.py` 从空场景开始，`pack` 模式会写入根目录的 `StarDream.blend`，手动修改请另存。只有重新生成待场话题码贴图时，才需要为 `source/mc_topic.py` 另装 `qrcode`。
+- **影片编码**使用 `source/master.py` 和 `source/encode.py`，需自备渲染帧和混音。母版的 90 秒时间轴与发布视频的剪辑不同。
+- **专项校验**需要对应素材。`source/validation/flight.py` 需要单独的 `Flight.blend`。部分录播和网页导览测试还依赖原始视频、`tour/` 或 `views/`，这些文件未随仓库分发。
+
+## 复原另一座建筑
+
+[Blender 建筑实景复原 Skill](.agents/skills/blender-venue-reconstruction/SKILL.md) 整理了这次制作中遇到的问题和验证方法。可以按问题查阅[影像定标](.agents/skills/blender-venue-reconstruction/references/survey.md)、[建模与动线](.agents/skills/blender-venue-reconstruction/references/geometry.md)、[材质与灯光](.agents/skills/blender-venue-reconstruction/references/appearance.md)和[镜头与渲染](.agents/skills/blender-venue-reconstruction/references/rendering.md)。
+
+要在其他项目中复用，把整个 [`blender-venue-reconstruction` 目录](.agents/skills/blender-venue-reconstruction/)复制到目标项目的 `.agents/skills/` 下。使用这个 Skill 无需下载上海模型。
+
+> 用 `$blender-venue-reconstruction` 帮我规划 GNZ48 星梦剧院的复原。我有一段进场视频、一张座位图和一段录播。哪些位置能先搭灰模？如果只能补拍一次，哪段最值得拍？
 
 ## 目录说明
 
 - `source/build.py` / `core.py`：主场景构建入口与通用建模工具
 - `source/street.py` / `lobby.py` / `staircase.py` / `gallery.py` / `hall.py` / `backstage.py`：各区域建筑与室内建模
 - `source/desk.py` / `visit.py` / `stills.py` / `pano.py` / `seatrender.py`：Blender 面板与渲染脚本
+- [`source/lenses.py`](source/lenses.py) 管理机位、场灯与天气切换，[`source/endcam.py`](source/endcam.py) 定义片尾退轨和飞行路径，[`source/encode.py`](source/encode.py) 负责分镜编码、拼接和帧数校验
 - `source/validation/`：尺寸、视线与净空校验脚本
 - `source/Colab.ipynb`：Colab 渲染笔记本
 

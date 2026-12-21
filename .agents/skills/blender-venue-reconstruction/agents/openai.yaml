@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender 建筑实景复原"
+  short_description: "用照片和视频校准建筑比例、验证动线与视线，排查材质、灯光和渲染问题"
+  default_prompt: "请用 $blender-venue-reconstruction 根据已有照片和视频复原这座建筑，先标明哪些尺寸有依据，并设计一条能验证空间关系的路线。"
