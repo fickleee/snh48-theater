@@ -1,4 +1,4 @@
 interface:
   display_name: "Blender 建筑实景复原"
-  short_description: "用照片和视频校准建筑比例、验证动线与视线，排查材质、灯光和渲染问题"
-  default_prompt: "请用 $blender-venue-reconstruction 根据已有照片和视频复原这座建筑，先标明哪些尺寸有依据，并设计一条能验证空间关系的路线。"
+  short_description: "从场馆名出发查找实景资料，用 Blender 还原建筑、行走路线和灯光"
+  default_prompt: "用 $blender-venue-reconstruction 帮我做个 GNZ48 星梦剧院吧。我想从门口一路走进去，找个座位坐下等开场。"

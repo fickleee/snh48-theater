@@ -70,11 +70,15 @@ python source/validation/controls.py StarDream.blend work/controls
 
 ## 复原另一座建筑
 
-[Blender 建筑实景复原 Skill](.agents/skills/blender-venue-reconstruction/SKILL.md) 整理了这次制作中遇到的问题和验证方法。可以按问题查阅[影像定标](.agents/skills/blender-venue-reconstruction/references/survey.md)、[建模与动线](.agents/skills/blender-venue-reconstruction/references/geometry.md)、[材质与灯光](.agents/skills/blender-venue-reconstruction/references/appearance.md)和[镜头与渲染](.agents/skills/blender-venue-reconstruction/references/rendering.md)。
+上海这版最早多做了一段楼梯，照样能走到二楼。后来把上楼和回头拍的两段视频对着看，才发现走到 MVP 墙前，在同一个平台上掉头就能接着往上走。我们把这类返工的经验整理成了一个 [Blender 建筑实景复原 Skill](.agents/skills/blender-venue-reconstruction/SKILL.md)。
 
-要在其他项目中复用，把整个 [`blender-venue-reconstruction` 目录](.agents/skills/blender-venue-reconstruction/)复制到目标项目的 `.agents/skills/` 下。使用这个 Skill 无需下载上海模型。
+在 Codex 里选中 `$blender-venue-reconstruction`，说说你想去哪儿就行。
 
-> 用 `$blender-venue-reconstruction` 帮我规划 GNZ48 星梦剧院的复原。我有一段进场视频、一张座位图和一段录播。哪些位置能先搭灰模？如果只能补拍一次，哪段最值得拍？
+> 能不能也做个 GNZ48 星梦剧院？我想从门口一路走进去，找个座位坐下等开场。
+
+Agent 会自己找资料。比如，进场视频里看不清的那扇门，可以去散场视频里找。想看观众席怎么排，可以翻翻成员在台上拍的合照。
+
+换项目时，把整个 [`blender-venue-reconstruction` 目录](.agents/skills/blender-venue-reconstruction/)复制到新项目的 `.agents/skills/` 下，无需下载上海模型。也可以直接看[怎么找资料和定尺寸](.agents/skills/blender-venue-reconstruction/references/survey.md)、[建模与动线](.agents/skills/blender-venue-reconstruction/references/geometry.md)、[材质与灯光](.agents/skills/blender-venue-reconstruction/references/appearance.md)和[镜头与渲染](.agents/skills/blender-venue-reconstruction/references/rendering.md)。
 
 ## 目录说明
 
